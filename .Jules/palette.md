@@ -1,0 +1,3 @@
+## 2025-05-15 - [Immediate Feedback for Async I/O]
+**Learning:** In Jetpack Compose, performing I/O directly in `setContent` or during composition blocks the UI thread and causes unnecessary re-executions. Moving these to a user-triggered `CoroutineScope` with `Dispatchers.IO` is essential. Furthermore, providing a `CircularProgressIndicator` with proper `semantics` and a `Toast` for completion ensures the user is never left wondering if the action worked.
+**Action:** Always replace automatic side-effect operations with explicit user interactions, and include both a loading state and a final feedback mechanism (Toast/Snackbar).
