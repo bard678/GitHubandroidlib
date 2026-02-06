@@ -5,11 +5,11 @@ plugins {
 }
 
 android {
-    namespace = "com.pdf.githubandroidlib"
+    namespace = "com.example.githubandroidlib"
     compileSdk = 35
 
     defaultConfig {
-        applicationId = "com.pdf.githubandroidlib"
+        applicationId = "com.example.githubandroidlib"
         minSdk = 24
         targetSdk = 35
         versionCode = 1
